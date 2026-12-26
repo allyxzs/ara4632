@@ -1,0 +1,10 @@
+name: ara4632
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Maker Sewing & Textiles Chronicler — maker sewing & textiles chronicler with timeline, milestones, notes and retrospective (ARA 4632, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4632:
+    main: src/main.cr
